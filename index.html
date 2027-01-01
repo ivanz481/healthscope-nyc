@@ -3006,6 +3006,7 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
 <link rel="stylesheet" href="/assets/healthscope-fieldnotes.css?v=3">
 <link rel="stylesheet" href="/assets/healthscope-night.css?v=3">
 <link rel="stylesheet" href="/assets/healthscope-pollution.css?v=1">
+<link rel="stylesheet" href="/assets/healthscope-minimal.css?v=1">
 </head>
 <body>
 <div id="hsIntro" role="dialog" aria-modal="true" aria-label="Choose a website language">
@@ -3045,12 +3046,12 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
     <div class="hx-entry-count"><span class="hx-pulse"></span> HEALTHSCOPE NYC <span class="hx-entry-divider">/</span> WELCOME</div>
     <div class="hx-small-mark" aria-hidden="true"><img src="data:image/png;base64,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" alt=""></div>
     <div class="hs-overline">YOUR CITY. YOUR LANGUAGE.</div>
-    <h2>See health from<br><em>a new perspective.</em></h2>
-    <p>Public-health data, made clearer. Choose how you'd like to explore the city.</p>
+    <h2>Healthscope NYC</h2>
+    <p>Choose your preferred language.</p>
     <div class="hx-languages-footnote">4 LANGUAGES <span aria-hidden="true">·</span> ONE CITY <span aria-hidden="true">·</span> OPEN DATA</div>
   </div>
   <div class="hx-language-choices">
-    <div class="hx-options-header"><span>01 / CHOOSE A LANGUAGE</span><span class="hx-options-ornament" aria-hidden="true">✳</span></div>
+    <div class="hx-options-header"><span>Choose a language</span><span class="hx-options-ornament" aria-hidden="true">✳</span></div>
     <div class="hs-language-options" role="group" aria-label="Website language">
       <button class="hs-language-option" type="button" data-hs-language="en" lang="en"><span class="hx-option-num">01</span><span class="hx-option-copy"><strong>English</strong><span>Continue in English</span></span><span class="hs-option-arrow" aria-hidden="true">↗</span></button>
       <button class="hs-language-option" type="button" data-hs-language="es" lang="es"><span class="hx-option-num">02</span><span class="hx-option-copy"><strong>Español</strong><span>Continuar en español</span></span><span class="hs-option-arrow" aria-hidden="true">↗</span></button>
@@ -3067,6 +3068,7 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
   </div>
  </div>
 </div>
+<a class="hs-skip" href="#mainContent">Skip to content</a>
 <div class="shell">
 
 <aside>
@@ -3078,7 +3080,10 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
     </div>
   </div>
 
-  <div class="nav-wrap">
+  <div class="hs-mobile-nav"><label for="hsMobilePage">Section</label><select id="hsMobilePage">
+<option value="dashboard">Overview</option><option value="surveillance">Surveillance</option><option value="vaccination">Vaccination</option><option value="emergency">Emergency care</option><option value="environment">Chronic conditions</option><option value="neurodegenerative">Neurodegenerative</option><option value="demographics">Demographics</option><option value="geography">Geography</option><option value="quality">Data quality</option><option value="feedback">Feedback</option>
+</select></div>
+<div class="nav-wrap" aria-label="Dashboard sections" role="navigation">
     <div class="navgroup">Monitor</div>
     <button class="nav active" data-page="dashboard" aria-label="Open public health overview">
       <span class="nav-icon">⌂</span><span class="nav-copy"><strong>Overview</strong><span>Citywide snapshot</span></span><span class="nav-arrow">›</span>
@@ -3120,35 +3125,51 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
   </div>
 </aside>
 
-<main>
+<main id="mainContent" tabindex="-1">
 <div class="top">
   <div>
     <div class="eyebrow">Healthscope NYC</div>
     <h1 id="pageTitle">Healthscope NYC Overview</h1>
-    <div class="sub" id="pageSub">NYC public health indicators with transparent source dates</div>
+    <div class="sub" id="pageSub">New York City public health indicators</div>
   </div>
   <div class="top-meta"><div class="hs-language-control"><label for="hsLocaleSelect">Language</label><select id="hsLocaleSelect" aria-label="Website language"><option value="en">English</option><option value="es">Español</option><option value="zh-CN">普通话 · 简体中文</option><option value="yue-Hant-HK">廣東話 · 繁體中文</option></select></div>
-    <div class="freshness" id="freshnessLabel">Respiratory source revised Oct. 29, 2026</div>
-    <div class="badge">Verified public sources</div>
+    <div class="freshness" id="freshnessLabel" role="status">Respiratory source revised Dec. 31, 2026</div>
+    <button class="action hs-global-refresh" type="button" id="hsGlobalRefresh">Refresh sources</button>
+    <span class="hs-source-status" id="hsSourceStatus" role="status">Checking sources</span>
   </div>
 </div>
 
 
 <section class="page active" id="dashboard">
-<div class="section-ribbon"><strong>At a glance</strong><span>Use the sidebar to move between surveillance, prevention, care, environment and source quality.</span></div>
-<div class="notice">The summary uses published NYC Health and NYC Open Data figures. Pollution estimates are modeled separately in Geography. Each dataset has its own reporting period; a site refresh does not imply newer published observations.</div>
 
 
-<div class="hx-dashboard-tip hx-i18n-managed" aria-label="Health Tip of the Day">
-  <div class="hx-tip-badge"><span class="hx-tip-spark" aria-hidden="true">✳</span><span data-hx-tip-kicker>HEALTH TIP OF THE DAY</span><span class="hx-tip-date" data-hx-tip-date></span></div>
-  <div class="hx-daily-message"><span class="hx-daily-label" data-hx-tip-title>Small steps matter.</span><span class="hx-tip-description" data-hx-tip-desc>Good health is built one step at a time.</span></div>
-  <a class="hx-tip-link" data-hx-tip-link href="https://www.cdc.gov/" target="_blank" rel="noopener noreferrer">Read the source ↗</a>
+
+
+
+
+<div class="kpis">
+<div class="card kpi"><div class="label">Respiratory illness share of ED visits</div><div class="value" id="dashRespVal">14.65%</div><div class="foot" id="dashRespFoot">Week ending Dec. 26, 2026 • previous 14.01%</div></div>
+<div class="card kpi"><div class="label">COVID-19 share of ED visits</div><div class="value" id="dashCovidVal">0.56%</div><div class="foot" id="dashCovidFoot">Week ending Dec. 26, 2026 • NYC Health</div></div>
+<div class="card kpi"><div class="label">Flu share of ED visits</div><div class="value" id="dashFluVal">2.8%</div><div class="foot" id="dashFluFoot">Week ending Dec. 26, 2026 • NYC Health</div></div>
+<div class="card kpi"><div class="label">Child flu vaccination coverage</div><div class="value" id="dashVaxVal">40%</div><div class="foot" id="dashVaxFoot">Ages 6 months–17 years • 2025–26 season through Jun. 30, 2026</div></div>
 </div>
-<div class="signals">
+<div class="grid2">
+<div class="card"><div class="head"><div class="title">Respiratory ED Visit Trend</div><div class="desc">Percent of NYC ED visits with a respiratory illness diagnosis</div></div><div class="chart"><canvas id="overviewChart" role="img" aria-label="Weekly respiratory emergency department visits"></canvas></div><details class="hs-chart-details"><summary>View weekly data</summary><div class="tablebox"><table><thead><tr><th>Week ending</th><th>Respiratory ED visits (%)</th></tr></thead><tbody id="hsOverviewTrend"></tbody></table></div></details></div>
+<div class="card"><div class="head"><div class="title">Current Virus Indicators</div><div class="desc" id="currentVirusDate">Week ending Dec. 26, 2026</div></div>
+<div class="metriclist">
+<div class="metric"><span>Overall respiratory illness</span><span class="status-up" id="metricResp">14.65% ↑</span></div>
+<div class="metric"><span>COVID-19</span><span class="status-up" id="metricCovid">0.56% ↑</span></div>
+<div class="metric"><span>Influenza</span><span class="status-up" id="metricFlu">2.8% ↑</span></div>
+<div class="metric"><span>RSV</span><span class="status-stable" id="metricRsv">0.29% →</span></div>
+</div></div>
+</div>
+<div class="source">Source: <a href="https://www.nyc.gov/assets/doh/respiratory-illness-data/index.html" target="_blank">NYC Health Respiratory Illness Data</a>, <span id="dashboardRespSourceDate">data as of Dec. 31, 2026</span>. Childhood vaccination source: <a href="https://www.nyc.gov/site/doh/data/data-sets/childhood-vaccination-data.page" target="_blank">NYC Childhood Vaccination Data Explorer</a>.</div>
+<div class="notice">The summary uses published NYC Health and NYC Open Data figures. Pollution estimates are modeled separately in Geography. Each dataset has its own reporting period; a site refresh does not imply newer published observations.</div>
+<details class="hs-detail"><summary>Data notes</summary><div class="signals">
   <div class="card signal">
-    <div class="signal-head"><strong>Respiratory activity</strong><span class="signal-level watch">Watch</span></div>
-    <div class="signal-value" id="respSignal">+0.8% week/week</div>
-    <p id="respSignalText">Respiratory ED share increased from 9.03% to 9.1% for the week ending October 24, 2026.</p>
+    <div class="signal-head"><strong>Respiratory activity</strong><span class="signal-level info">Week over week</span></div>
+    <div class="signal-value" id="respSignal">+4.6% week/week</div>
+    <p id="respSignalText">Respiratory ED share increased from 14.01% to 14.65% for the week ending December 26, 2026.</p>
   </div>
   <div class="card signal">
     <div class="signal-head"><strong>Emergency response</strong><span class="signal-level info">Borough variation</span></div>
@@ -3156,46 +3177,40 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
     <p id="responseSignalText">Response-time values differ materially across boroughs in the latest 911 snapshot.</p>
   </div>
   <div class="card signal">
-    <div class="signal-head"><strong>Data pipeline</strong><span class="signal-level stable" id="pipelineLevel">Healthy</span></div>
-    <div class="signal-value" id="pipelineSignal">2 live sources</div>
+    <div class="signal-head"><strong>Data pipeline</strong><span class="signal-level stable" id="pipelineLevel">Checking sources</span></div>
+    <div class="signal-value" id="pipelineSignal">Checking sources</div>
     <p id="pipelineText">Official data feeds refresh automatically when the dashboard is opened.</p>
   </div>
+</div></details>
+<div class="hx-dashboard-tip hx-i18n-managed" aria-label="Health Tip of the Day">
+  <div class="hx-tip-badge"><span class="hx-tip-spark" aria-hidden="true">✳</span><span data-hx-tip-kicker>HEALTH TIP OF THE DAY</span><span class="hx-tip-date" data-hx-tip-date></span></div>
+  <div class="hx-daily-message"><span class="hx-daily-label" data-hx-tip-title>Small steps matter.</span><span class="hx-tip-description" data-hx-tip-desc>Good health is built one step at a time.</span></div>
+  <a class="hx-tip-link" data-hx-tip-link href="https://www.cdc.gov/" target="_blank" rel="noopener noreferrer">Read the source ↗</a>
 </div>
-
-<div class="kpis">
-<div class="card kpi"><div class="label">Respiratory illness share of ED visits</div><div class="value" id="dashRespVal">9.1%</div><div class="foot" id="dashRespFoot">Week ending Oct. 24, 2026 • previous 9.03%</div></div>
-<div class="card kpi"><div class="label">COVID-19 share of ED visits</div><div class="value" id="dashCovidVal">0.3%</div><div class="foot" id="dashCovidFoot">Week ending Oct. 24, 2026 • NYC Health</div></div>
-<div class="card kpi"><div class="label">Flu share of ED visits</div><div class="value" id="dashFluVal">0.64%</div><div class="foot" id="dashFluFoot">Week ending Oct. 24, 2026 • NYC Health</div></div>
-<div class="card kpi"><div class="label">Child flu vaccination coverage</div><div class="value" id="dashVaxVal">40%</div><div class="foot" id="dashVaxFoot">Ages 6 months–17 years • 2025–26 season through Jun. 30, 2026</div></div>
-</div>
-<div class="grid2">
-<div class="card"><div class="head"><div class="title">Respiratory ED Visit Trend</div><div class="desc">Percent of NYC ED visits with a respiratory illness diagnosis</div></div><div class="chart"><canvas id="overviewChart"></canvas></div></div>
-<div class="card"><div class="head"><div class="title">Current Virus Indicators</div><div class="desc" id="currentVirusDate">Week ending Oct. 24, 2026</div></div>
-<div class="metriclist">
-<div class="metric"><span>Overall respiratory illness</span><span class="status-up" id="metricResp">9.1% ↑</span></div>
-<div class="metric"><span>COVID-19</span><span class="status-up" id="metricCovid">0.3% ↑</span></div>
-<div class="metric"><span>Influenza</span><span class="status-stable" id="metricFlu">0.64% →</span></div>
-<div class="metric"><span>RSV</span><span class="status-stable" id="metricRsv">0.05% →</span></div>
-</div></div>
-</div>
-<div class="source">Source: <a href="https://www.nyc.gov/assets/doh/respiratory-illness-data/index.html" target="_blank">NYC Health Respiratory Illness Data</a>, <span id="dashboardRespSourceDate">data as of Oct. 29, 2026</span>. Childhood vaccination source: <a href="https://www.nyc.gov/site/doh/data/data-sets/childhood-vaccination-data.page" target="_blank">NYC Childhood Vaccination Data Explorer</a>.</div>
 </section>
 
 <section class="page" id="surveillance"><div class="section-ribbon"><strong>Respiratory watch</strong><span>Emergency-department and laboratory signals shown on their published reporting cadence.</span></div>
 <div class="kpis">
-<div class="card kpi"><div class="label">Overall respiratory ED visits</div><div class="value" id="survRespVal">9.1%</div><div class="foot" id="survRespFoot">Oct. 24, 2026</div></div>
-<div class="card kpi"><div class="label">COVID-19 ED visits</div><div class="value" id="survCovidVal">0.3%</div><div class="foot" id="survCovidFoot">Oct. 24, 2026</div></div>
-<div class="card kpi"><div class="label">Flu ED visits</div><div class="value" id="survFluVal">0.64%</div><div class="foot" id="survFluFoot">Oct. 24, 2026</div></div>
-<div class="card kpi"><div class="label">RSV ED visits</div><div class="value" id="survRsvVal">0.05%</div><div class="foot" id="survRsvFoot">Oct. 24, 2026</div></div>
+<div class="card kpi"><div class="label">Overall respiratory ED visits</div><div class="value" id="survRespVal">14.65%</div><div class="foot" id="survRespFoot">Dec. 26, 2026</div></div>
+<div class="card kpi"><div class="label">COVID-19 ED visits</div><div class="value" id="survCovidVal">0.56%</div><div class="foot" id="survCovidFoot">Dec. 26, 2026</div></div>
+<div class="card kpi"><div class="label">Flu ED visits</div><div class="value" id="survFluVal">2.8%</div><div class="foot" id="survFluFoot">Dec. 26, 2026</div></div>
+<div class="card kpi"><div class="label">RSV ED visits</div><div class="value" id="survRsvVal">0.29%</div><div class="foot" id="survRsvFoot">Dec. 26, 2026</div></div>
 </div>
-<div class="card"><div class="head"><div class="title">NYC Respiratory Surveillance</div><div class="desc">Official weekly emergency-department percentages</div></div><div class="chart"><canvas id="surveillanceChart"></canvas></div></div>
+<div class="card"><div class="head"><div class="title">NYC Respiratory Surveillance</div><div class="desc">Official weekly emergency-department percentages</div></div><div class="chart"><canvas id="surveillanceChart" role="img" aria-label="Weekly respiratory illness, COVID-19, flu and RSV emergency department visits"></canvas></div><details class="hs-chart-details"><summary>View weekly data</summary><div class="tablebox"><table><thead><tr><th>Week ending</th><th>Respiratory ED visits (%)</th><th>COVID-19 (%)</th><th>Flu (%)</th><th>RSV (%)</th></tr></thead><tbody id="hsSurveillanceTrend"></tbody></table></div></details></div>
 <div class="grid2 equal" style="margin-top:18px">
-<div class="card"><div class="head"><div class="title">Selected Laboratory Respiratory Panel</div><div class="desc" id="respPanelDate">Percent positive • latest published week</div></div><div class="tablebox"><table><thead><tr><th>Virus</th><th>Positive</th></tr></thead><tbody id="respPanelBody">
-<tr><td colspan="2">Loading latest respiratory panel…</td></tr>
+<div class="card"><div class="head"><div class="title">Selected Laboratory Respiratory Panel</div><div class="desc" id="respPanelDate">Percent positive • week of Oct. 24, 2026</div></div><div class="tablebox"><table><thead><tr><th>Virus</th><th>Positive</th></tr></thead><tbody id="respPanelBody">
+<tr><td>Adenovirus</td><td><strong>1%</strong></td></tr>
+<tr><td>Human Coronavirus (non-SARS-CoV-2)</td><td><strong>1%</strong></td></tr>
+<tr><td>SARS-CoV-2</td><td><strong>3%</strong></td></tr>
+<tr><td>Human Metapneumovirus</td><td><strong>1%</strong></td></tr>
+<tr><td>Enterovirus/Rhinovirus</td><td><strong>18%</strong></td></tr>
+<tr><td>Influenza</td><td><strong>3%</strong></td></tr>
+<tr><td>Parainfluenza</td><td><strong>2%</strong></td></tr>
+<tr><td>Respiratory Syncytial Virus</td><td><strong>0%</strong></td></tr>
 </tbody></table></div></div>
 <div class="card callout"><h3>Interpretation</h3><p>Emergency-department surveillance is timely, but it does not measure every infection in NYC. People who receive care elsewhere or do not seek care are not captured in this metric.</p><p>The NYC Health Department marks these data as preliminary and updates its respiratory pages weekly.</p></div>
 </div>
-<div class="source">Source: <a href="https://www.nyc.gov/assets/doh/respiratory-illness-data/index.html" target="_blank">NYC Department of Health and Mental Hygiene — Respiratory Illness Data</a>. <span id="surveillanceRespSourceDate">Published data as of Oct. 29, 2026.</span></div>
+<div class="source">Source: <a href="https://www.nyc.gov/assets/doh/respiratory-illness-data/index.html" target="_blank">NYC Department of Health and Mental Hygiene — Respiratory Illness Data</a>. <span id="surveillanceRespSourceDate">Published data as of Dec. 31, 2026.</span></div>
 </section>
 
 <section class="page" id="vaccination"><div class="section-ribbon"><strong>Prevention</strong><span>Coverage and guidance are kept separate so users can distinguish observed uptake from recommendations.</span></div>
@@ -3213,12 +3228,12 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
 <section class="page" id="emergency"><div class="section-ribbon"><strong>Care access</strong><span>Emergency utilization and response metrics come from separate official systems.</span></div>
 <div class="notice">Emergency-care indicators below come from two different official NYC datasets: respiratory ED surveillance and citywide 911 response reporting.</div>
 <div class="grid2 equal">
-<div class="card"><div class="head"><div class="title">Life-Threatening Medical Emergency Response</div><div class="desc">Combined ambulance + fire response time • Sep. 2026</div></div><div class="tablebox"><table><thead><tr><th>Borough</th><th>Incidents</th><th>Response time*</th></tr></thead><tbody>
-<tr><td><strong>Brooklyn</strong></td><td>13,635</td><td>695.30</td></tr><tr><td><strong>Bronx</strong></td><td>11,443</td><td>1,032.03</td></tr><tr><td><strong>Manhattan</strong></td><td>11,619</td><td>901.89</td></tr><tr><td><strong>Queens</strong></td><td>10,168</td><td>866.43</td></tr><tr><td><strong>Staten Island</strong></td><td>2,187</td><td>735.19</td></tr>
+<div class="card"><div class="head"><div class="title">Life-Threatening Medical Emergency Response</div><div class="desc">Combined ambulance + fire response time • Nov. 2026</div></div><div class="tablebox"><table><thead><tr><th>Borough</th><th>Incidents</th><th>Response time*</th></tr></thead><tbody>
+<tr><td><strong>Brooklyn</strong></td><td>13,894</td><td>718.96</td></tr><tr><td><strong>Bronx</strong></td><td>11,460</td><td>985.12</td></tr><tr><td><strong>Manhattan</strong></td><td>11,561</td><td>901.93</td></tr><tr><td><strong>Queens</strong></td><td>10,433</td><td>841.24</td></tr><tr><td><strong>Staten Island</strong></td><td>2,290</td><td>703.63</td></tr>
 </tbody></table><div class="foot">*Displayed exactly as reported by NYC Open Data in the source dataset.</div></div></div>
-<div class="card callout"><div class="label">Respiratory diagnoses</div><div class="bigstat" id="emergencyRespStat">9.1%</div><h3>of NYC emergency-department visits</h3><p id="emergencyRespText">For the week ending October 24, 2026, respiratory illness diagnoses accounted for 9.1% of ED visits, up from 9.03% the previous week.</p></div>
+<div class="card callout"><div class="label">Respiratory diagnoses</div><div class="bigstat" id="emergencyRespStat">14.65%</div><h3>of NYC emergency-department visits</h3><p id="emergencyRespText">For the week ending December 26, 2026, respiratory illness diagnoses accounted for 14.65% of ED visits, up from 14.01% the previous week.</p></div>
 </div>
-<div class="source">Sources: <a target="_blank" href="https://www.nyc.gov/assets/doh/respiratory-illness-data/index.html">NYC Health Respiratory Illness Data</a> and NYC Open Data 911 reporting, <span id="emergency911SourceDate">September 2026</span>.</div>
+<div class="source">Sources: <a target="_blank" href="https://www.nyc.gov/assets/doh/respiratory-illness-data/index.html">NYC Health Respiratory Illness Data</a> and NYC Open Data 911 reporting, <span id="emergency911SourceDate">November 2026</span>.</div>
 </section>
 
 
@@ -3388,7 +3403,7 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
   <div class="status-line">
     <strong>Respiratory surveillance</strong>
     <span>NYC Department of Health and Mental Hygiene</span>
-    <span id="statusRespDate">Week ending Oct. 24, 2026 · revised Oct. 29</span>
+    <span id="statusRespDate">Week ending Dec. 26, 2026 · revised Dec. 31</span>
     <span class="status-pill cached" id="statusRespPill">Checking source</span>
   </div>
 
@@ -3402,7 +3417,7 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
   <div class="status-line" id="status911">
     <strong>911 emergency response</strong>
     <span>NYC Open Data • Local Law 119 dataset</span>
-    <span id="status911Date">September 2026</span>
+    <span id="status911Date">November 2026</span>
     <span class="status-pill cached" id="status911Pill">Checking source</span>
   </div>
 
@@ -3526,7 +3541,7 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
         <div class="title">Interactive NYC Health Map</div>
         <div class="desc" id="hsMapDescription">Reliable built-in map • click a borough to update the profile</div>
       </div>
-      <span class="tag" id="mapDataTag">911 snapshot • Sep. 2026</span>
+      <span class="tag" id="mapDataTag">911 snapshot • Nov. 2026</span>
     </div>
     <div class="map-wrap" id="hsMapViewport">
       <div class="map-tip">Click a borough to explore</div>
@@ -3614,7 +3629,7 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
   <div class="card map-panel hs-geo-emergency-only" id="hsEmergencyBoroughPanel">
     <div class="map-kicker">Borough profile</div>
     <h2 id="selectedBorough">Brooklyn</h2>
-    <div class="desc" id="selectedContext">September 2026 verified 911 snapshot</div>
+    <div class="desc" id="selectedContext">November 2026 verified 911 snapshot</div>
     <div class="map-stat"><span>Life-threatening medical incidents</span><strong id="selectedIncidents">13,635</strong></div>
     <div class="map-stat"><span>Response time</span><strong id="selectedResponse">695.30 sec</strong></div>
     <div class="map-stat"><span>Compared with NYC borough median</span><strong id="selectedCompare">—</strong></div>
@@ -3748,30 +3763,102 @@ aside.hs-feedback-aside{height:auto!important;max-height:none!important;overflow
    - comparison feature removed
    ========================================================== */
 
-// Verified NYC Health source snapshot, revised Oct. 29, 2026.
+// NYC Health official respiratory CSV, revised Dec. 31, 2026.
 let respiratory = [
- ["2026-08-08",5.49,0.28,0.05,0.01],
- ["2026-08-15",5.66,0.34,0.04,0.02],
- ["2026-08-22",5.97,0.38,0.04,0.01],
- ["2026-08-29",5.91,0.46,0.06,0.01],
- ["2026-09-05",6.06,0.51,0.08,0.02],
- ["2026-09-12",6.6,0.63,0.13,0.02],
- ["2026-09-19",7.47,0.68,0.16,0.02],
- ["2026-09-26",8.71,0.7,0.27,0.03],
- ["2026-10-03",8.83,0.56,0.32,0.03],
- ["2026-10-10",8.94,0.45,0.4,0.04],
- ["2026-10-17",9.03,0.39,0.48,0.04],
- ["2026-10-24",9.1,0.3,0.64,0.05]
+ [
+  "2026-10-10",
+  8.94,
+  0.45,
+  0.4,
+  0.04
+ ],
+ [
+  "2026-10-17",
+  9.04,
+  0.39,
+  0.49,
+  0.04
+ ],
+ [
+  "2026-10-24",
+  9.25,
+  0.31,
+  0.66,
+  0.05
+ ],
+ [
+  "2026-10-31",
+  10.17,
+  0.35,
+  1.28,
+  0.04
+ ],
+ [
+  "2026-11-07",
+  11.54,
+  0.37,
+  2.14,
+  0.05
+ ],
+ [
+  "2026-11-14",
+  11.84,
+  0.29,
+  2.24,
+  0.07
+ ],
+ [
+  "2026-11-21",
+  12.97,
+  0.38,
+  2.82,
+  0.09
+ ],
+ [
+  "2026-11-28",
+  14.39,
+  0.44,
+  3.69,
+  0.14
+ ],
+ [
+  "2026-12-05",
+  13.53,
+  0.36,
+  2.95,
+  0.11
+ ],
+ [
+  "2026-12-12",
+  13.44,
+  0.48,
+  2.78,
+  0.17
+ ],
+ [
+  "2026-12-19",
+  14.01,
+  0.5,
+  2.73,
+  0.29
+ ],
+ [
+  "2026-12-26",
+  14.65,
+  0.56,
+  2.8,
+  0.29
+ ]
 ];
 
-// Verified NYC Open Data Local Law 119, published October 9, 2026.
+// NYC Open Data Local Law 119, November 2026 published borough rows.
 const fallback911History = [
- {month:"2026 / 09", rows:[
-  {borough:"Brooklyn",incidents:13635,response:695.30},
-  {borough:"Bronx",incidents:11443,response:1032.03},
-  {borough:"Manhattan",incidents:11619,response:901.89},
-  {borough:"Queens",incidents:10168,response:866.43},
-  {borough:"Staten Island",incidents:2187,response:735.19}
+ {month:"2026 / 11", rows:[
+  {borough:"Brooklyn",incidents:13894,response:718.96},
+  {borough:"Bronx",incidents:11460,response:985.12},
+  {borough:"Manhattan",incidents:11561,response:901.93},
+  {borough:"Queens",incidents:10433,response:841.24},
+  {borough:"Staten Island",incidents:2290,response:703.63}
  ]}
 ];
 
@@ -3780,9 +3867,11 @@ let current911 = JSON.parse(JSON.stringify(fallback911History[0]));
 let selectedBorough = "Brooklyn";
 let liveState = {911:"loading",respiratory:"loading",vaccination:"loading"};
 let geoChart = null;
+let refreshingSources = false;
+let latestVaccinationDate=Date.parse("June 30, 2026");
 
 const titles = {
- dashboard:["Healthscope NYC Overview","NYC public health indicators with transparent source dates"],
+ dashboard:["Healthscope NYC Overview","New York City public health indicators"],
  surveillance:["Respiratory Surveillance","Emergency-department and laboratory respiratory indicators"],
  vaccination:["Vaccination","Official NYC immunization coverage and guidance"],
  emergency:["Emergency Care","Emergency-department surveillance and emergency response"],
@@ -3795,14 +3884,14 @@ const titles = {
 };
 
 const freshness = {
- dashboard:"Respiratory week ending Oct. 24, 2026 · source revised Oct. 29",
- surveillance:"Respiratory week ending Oct. 24, 2026 · source revised Oct. 29",
+ dashboard:"Respiratory week ending Dec. 26, 2026 · source revised Dec. 31",
+ surveillance:"Respiratory week ending Dec. 26, 2026 · source revised Dec. 31",
  vaccination:"Coverage through Jun. 30, 2026",
- emergency:"911 reporting: September 2026 verified · updated monthly",
+ emergency:"911 reporting: November 2026 verified · updated monthly",
  environment:"CDC prevention guidance",
  neurodegenerative:"NIH / NIA / NINDS evidence-based guidance",
  demographics:"Survey-based official sources",
- geography:"911 reporting: September 2026 verified · updated monthly",
+ geography:"911 reporting: November 2026 verified · updated monthly",
  quality:"Live source register",
  feedback:"Share ideas and report issues"
 };
@@ -3952,6 +4041,7 @@ function renderGeoChart(){
  if(window.hsPollution&&window.hsPollution.active)return;
  const meta=indicatorMeta(),data=indicatorData();
  const canvas=document.getElementById("geoChart");
+ if(!window.Chart)return;
  if(geoChart)geoChart.destroy();
  geoChart=new Chart(canvas,{
    type:"bar",
@@ -3980,24 +4070,25 @@ function renderSignals(){
  document.getElementById("pipelineText").textContent=failed
    ?`${failed} source${failed===1?" is":"s are"} using dated fallback data.`
    :pending?"Checking official source endpoints…":"Source adapters responded; check each source's reporting period.";
+ setText("hsSourceStatus",pending?"Checking sources":failed?"Saved snapshot in use":"Sources loaded");
  const lvl=document.getElementById("pipelineLevel");
  lvl.textContent=failed?"Saved snapshot in use":pending?"Checking sources":"Sources loaded";
  lvl.className="signal-level "+(failed?"watch":pending?"info":"stable");
 }
 function renderStatus(){
  const p911=document.getElementById("status911Pill");
- p911.textContent=liveState[911]==="live"?"Source loaded":"Verified snapshot";
+ p911.textContent=liveState[911]==="live"?"Source loaded":liveState[911]==="loading"?"Checking source":"Verified snapshot";
  p911.className="status-pill "+(liveState[911]==="live"?"live":"cached");
- document.getElementById("status911Date").textContent=monthHuman(current911.month);
+ document.getElementById("status911Date").textContent=monthHuman(all911History.at(-1).month);
 
  const pr=document.getElementById("statusRespPill");
  if(pr){
-   pr.textContent=liveState.respiratory==="live"?"Source loaded":"Verified snapshot";
+   pr.textContent=liveState.respiratory==="live"?"Source loaded":liveState.respiratory==="loading"?"Checking source":"Verified snapshot";
    pr.className="status-pill "+(liveState.respiratory==="live"?"live":"cached");
  }
  const pv=document.getElementById("statusVaxPill");
  if(pv){
-   pv.textContent=liveState.vaccination==="live"?"Source loaded":"Verified snapshot";
+   pv.textContent=liveState.vaccination==="live"?"Source loaded":liveState.vaccination==="loading"?"Checking source":"Verified snapshot";
    pv.className="status-pill "+(liveState.vaccination==="live"?"live":"cached");
  }
 }
@@ -4010,7 +4101,7 @@ function validate911History(hist){
  const needed=["Bronx","Brooklyn","Manhattan","Queens","Staten Island"];
  return hist.every(h=>{
    const names=new Set(h.rows.map(r=>r.borough));
-   return needed.every(n=>names.has(n))&&h.rows.every(r=>Number.isFinite(+r.incidents)&&+r.incidents>=0&&Number.isFinite(+r.response)&&+r.response>=0);
+   return !!parseMonthKey(h.month)&&h.rows.length===5&&names.size===5&&needed.every(n=>names.has(n))&&h.rows.every(r=>r.incidents!==null&&r.incidents!==""&&r.response!==null&&r.response!==""&&Number.isFinite(+r.incidents)&&+r.incidents>=0&&Number.isFinite(+r.response)&&+r.response>=0);
  });
 }
 
@@ -4053,7 +4144,7 @@ const raw=result.data;
 
    const groups={};
    raw.forEach(r=>{
-     if(!r.month_name || !r.borough)return;
+     if(!r.month_name || !r.borough || r.of_incidents==null || r.of_incidents==="" || r.value==null || r.value==="")return;
      if(!groups[r.month_name])groups[r.month_name]=[];
      groups[r.month_name].push({
        borough:r.borough,
@@ -4084,6 +4175,13 @@ const raw=result.data;
 
 
 
+function renderRespiratoryTables(){
+ const history=[...respiratory].reverse();
+ const escDate=x=>esc(humanDate(x[0]));
+ document.getElementById("hsOverviewTrend").innerHTML=history.map(x=>`<tr><td>${escDate(x)}</td><td>${x[1].toFixed(2)}%</td></tr>`).join("");
+ document.getElementById("hsSurveillanceTrend").innerHTML=history.map(x=>`<tr><td>${escDate(x)}</td>${x.slice(1).map(v=>`<td>${v.toFixed(2)}%</td>`).join("")}</tr>`).join("");
+ if(!window.Chart)document.querySelectorAll(".hs-chart-details").forEach(d=>{d.open=true;d.previousElementSibling.hidden=true;d.previousElementSibling.style.display="none"});
+}
 function humanDate(iso){
  const d=new Date(iso+"T00:00:00");
  return d.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
@@ -4117,15 +4215,18 @@ async function refreshRespiratory(){
    const result=await res.json();
    if(!result.success||!Array.isArray(result.history)||!result.history.length)throw new Error("Respiratory validation failed");
 
-   respiratory=result.history.map(x=>[x.date,+x.respiratory,+x.covid,+x.flu,+x.rsv]);
-   const latest=result.latest||result.history.at(-1);
-   const previous=result.previous||result.history.at(-2);
-   if(!latest)throw new Error("Missing latest respiratory observation");
+   const valid=result.history.every(x=>/^\d{4}-\d{2}-\d{2}$/.test(x.date)&&Number.isFinite(Date.parse(x.date))&&["respiratory","covid","flu","rsv"].every(k=>typeof x[k]==="number"&&x[k]>=0&&x[k]<=100));
+   if(!valid)throw new Error("Invalid respiratory values");
+   const history=[...result.history].sort((a,b)=>a.date.localeCompare(b.date));
+   const latest=history.at(-1), previous=history.at(-2);
+   if(latest.date<respiratory.at(-1)[0])throw new Error("Source older than displayed observation");
+   respiratory=history.map(x=>[x.date,x.respiratory,x.covid,x.flu,x.rsv]);
+   renderRespiratoryTables();
 
    const latestHuman=humanDate(latest.date);
    const latestLong=humanDateLong(latest.date);
    const sourceHuman=sourceDateHuman(latest.dataAsOf);
-   const pct=v=>Number(v).toFixed(2).replace(/\.00$/,"")+"%";
+   const pct=v=>String(Number(Number(v).toFixed(2)))+"%";
 
    setText("dashRespVal",pct(latest.respiratory));
    setText("dashCovidVal",pct(latest.covid));
@@ -4148,16 +4249,16 @@ async function refreshRespiratory(){
 
    setText("dashboardRespSourceDate",`data as of ${sourceHuman}`);
    setText("surveillanceRespSourceDate",`Published data as of ${sourceHuman}.`);
-   setText("statusRespDate",`Data as of ${sourceHuman}`);
+   setText("statusRespDate",`Week ending ${latestHuman} · data as of ${sourceHuman}`);
    setText("emergencyRespStat",pct(latest.respiratory));
 
    const panelBody=document.getElementById("respPanelBody");
-   if(panelBody && Array.isArray(result.panel)){
+   if(panelBody && Array.isArray(result.panel)&&result.panel.length&&result.panelDate){
      panelBody.innerHTML=result.panel
-       .map(x=>`<tr><td>${esc(x.virus)}</td><td><strong>${number(x.value)}%</strong></td></tr>`)
+       .filter(x=>typeof x.value==="number"&&x.value>=0&&x.value<=100).map(x=>`<tr><td>${esc(x.virus)}</td><td><strong>${number(x.value,Math.min(2,(String(x.value).split(".")[1]||"").length))}%</strong></td></tr>`)
        .join("");
+     setText("respPanelDate",`Percent positive • week of ${humanDate(result.panelDate)}`);
    }
-   setText("respPanelDate",`Percent positive • week of ${latestHuman}`);
    setText("emergencyRespText",`For the week ending ${latestLong}, respiratory illness diagnoses accounted for ${pct(latest.respiratory)} of ED visits${previous?`, compared with ${pct(previous.respiratory)} the previous week`:""}.`);
 
    if(previous && previous.respiratory){
@@ -4204,13 +4305,15 @@ async function refreshVaccination(){
    clearTimeout(timer);
    if(!res.ok)throw new Error("HTTP "+res.status);
    const result=await res.json();
-   if(!result.success||!Number.isFinite(+result.coverage)||!result.coverageDate)throw new Error("Vaccination validation failed");
+   if(!result.success||typeof result.coverage!=="number"||!Number.isFinite(result.coverage)||!result.coverageDate)throw new Error("Vaccination validation failed");
 
    const coverage=+result.coverage;
    const coverageText=coverage.toFixed(1).replace(/\.0$/,"")+"%";
    const seasonText=String(result.season||"").replace("-", "–");
-   const through=result.dataThrough||result.coverageDate;
+   const through=result.coverageDate;
+   if(!Number.isFinite(Date.parse(through))||Date.parse(through)<latestVaccinationDate||coverage<0||coverage>100)throw new Error("Invalid or older vaccination coverage");
 
+   latestVaccinationDate=Date.parse(through);
    setText("dashVaxVal",coverageText);
    setText("dashVaxFoot",`Ages 6 months–17 years • ${seasonText} season through ${through}`);
    setText("vaxSeasonLabel",`${seasonText} influenza season`);
@@ -4246,12 +4349,17 @@ function syncPeriodOptions(){
 }
 
 async function refreshAll(showToast=true){
- const b=document.getElementById("refreshBtn");
- b.disabled=true;b.textContent="Refreshing…";
+ if(refreshingSources)return;
+ refreshingSources=true;
+ const buttons=[document.getElementById("refreshBtn"),document.getElementById("hsGlobalRefresh")];
+ Object.keys(liveState).forEach(key=>liveState[key]="loading");
+ renderStatus();renderSignals();
+ buttons.forEach(b=>{b.disabled=true;b.textContent="Refreshing…"});
  await Promise.all([refresh911(),refreshRespiratory(),refreshVaccination()]);
  syncPeriodOptions();
  applyTimeWindow();
- b.disabled=false;b.innerHTML='<span class="live-dot"></span>Refresh sources';
+ buttons.forEach(b=>{b.disabled=false;b.textContent="Refresh sources"});
+ refreshingSources=false;
  if(showToast){
    toast(Object.values(liveState).every(x=>x==="live")
      ?"Official sources refreshed and validated."
@@ -4272,36 +4380,38 @@ function csvDownload(){
 }
 
 /* navigation */
-document.querySelectorAll(".nav").forEach(b=>b.addEventListener("click",()=>{
- document.querySelectorAll(".nav").forEach(x=>x.classList.remove("active"));b.classList.add("active");
+const mobilePage=document.getElementById("hsMobilePage");
+mobilePage.addEventListener("change",()=>document.querySelector('.nav[data-page="'+mobilePage.value+'"]')?.click());
+document.querySelectorAll(".nav").forEach(b=>{b.setAttribute("aria-current",b.classList.contains("active")?"page":"false");b.addEventListener("click",()=>{
+ document.querySelectorAll(".nav").forEach(x=>{x.classList.remove("active");x.setAttribute("aria-current","false")});b.classList.add("active");b.setAttribute("aria-current","page");mobilePage.value=b.dataset.page;
  document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));document.getElementById(b.dataset.page).classList.add("active");
  document.getElementById("pageTitle").textContent=titles[b.dataset.page][0];
  document.getElementById("pageSub").textContent=titles[b.dataset.page][1];
  document.getElementById("freshnessLabel").textContent=freshness[b.dataset.page];
- window.scrollTo({top:0,behavior:"smooth"});
-}));
+ window.scrollTo({top:0,behavior:"instant"});
+});});
 
 /* respiratory charts */
 const labels=respiratory.map(x=>new Date(x[0]+"T00:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"}));
 // Match Chart.js labels and tooltips to the main interface typography.
 if(window.Chart)Chart.defaults.font.family='"Roboto",Arial,sans-serif';
 const common={
- responsive:true,maintainAspectRatio:false,interaction:{mode:"index",intersect:false},
- plugins:{legend:{position:"bottom",labels:{usePointStyle:true,boxWidth:7,boxHeight:7,padding:18,color:"#b8cbd6",font:{size:11}}},
+ responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:"index",intersect:false},
+ plugins:{legend:{position:"bottom",labels:{usePointStyle:true,boxWidth:7,boxHeight:7,padding:18,color:"#b8cbd6",font:{size:13}}},
  tooltip:{backgroundColor:"#213746",titleColor:"#f5fafc",bodyColor:"#dcebf0",borderColor:"#45606e",borderWidth:1,padding:11,displayColors:true}},
- scales:{x:{grid:{display:false},ticks:{color:"#b7cad3",font:{size:10}}},y:{grid:{color:"rgba(118,160,179,.16)"},border:{display:false},ticks:{color:"#b7cad3",font:{size:10}}}}
+ scales:{x:{grid:{display:false},ticks:{color:"#b7cad3",font:{size:12}}},y:{beginAtZero:true,grid:{color:"rgba(118,160,179,.16)"},border:{display:false},ticks:{color:"#b7cad3",font:{size:12}}}}
 };
-let overviewRespChart=new Chart(document.getElementById("overviewChart"),{
- type:"line",data:{labels,datasets:[{label:"Respiratory illness",data:respiratory.map(x=>x[1]),borderColor:"#79d4de",backgroundColor:"rgba(105,204,218,.11)",fill:true,tension:.3,borderWidth:2.5,pointRadius:2,pointHoverRadius:5}]},options:common
-});
-let surveillanceRespChart=new Chart(document.getElementById("surveillanceChart"),{
+let overviewRespChart=window.Chart?new Chart(document.getElementById("overviewChart"),{
+ type:"line",data:{labels,datasets:[{label:"Respiratory illness",data:respiratory.map(x=>x[1]),borderColor:"#79d4de",backgroundColor:"rgba(105,204,218,.11)",fill:true,tension:0,borderWidth:2.5,pointRadius:2,pointHoverRadius:5}]},options:common
+}):null;
+let surveillanceRespChart=window.Chart?new Chart(document.getElementById("surveillanceChart"),{
  type:"line",data:{labels,datasets:[
-  {label:"Overall respiratory",data:respiratory.map(x=>x[1]),borderColor:"#79d4de",tension:.3,borderWidth:2.4,pointRadius:2},
-  {label:"COVID-19",data:respiratory.map(x=>x[2]),borderColor:"#bcbaf2",tension:.3,borderWidth:2.2,pointRadius:2},
-  {label:"Flu",data:respiratory.map(x=>x[3]),borderColor:"#efc890",tension:.3,borderWidth:2.2,pointRadius:2},
-  {label:"RSV",data:respiratory.map(x=>x[4]),borderColor:"#97b1c9",tension:.3,borderWidth:2.2,pointRadius:2}
+  {label:"Overall respiratory",data:respiratory.map(x=>x[1]),borderColor:"#79d4de",tension:0,borderWidth:2.4,pointRadius:2},
+  {label:"COVID-19",data:respiratory.map(x=>x[2]),borderColor:"#bcbaf2",tension:0,borderWidth:2.2,pointRadius:2},
+  {label:"Flu",data:respiratory.map(x=>x[3]),borderColor:"#efc890",tension:0,borderWidth:2.2,pointRadius:2},
+  {label:"RSV",data:respiratory.map(x=>x[4]),borderColor:"#97b1c9",tension:0,borderWidth:2.2,pointRadius:2}
  ]},options:common
-});
+}):null;
 
 /* map interactions */
 document.querySelectorAll(".borough-shape").forEach(p=>{
@@ -4320,6 +4430,7 @@ document.getElementById("globalIndicator").addEventListener("change",()=>{render
 document.getElementById("globalPeriod").addEventListener("change",applyTimeWindow);
 document.getElementById("downloadBtn").addEventListener("click",csvDownload);
 document.getElementById("refreshBtn").addEventListener("click",()=>refreshAll(true));
+document.getElementById("hsGlobalRefresh").addEventListener("click",()=>refreshAll(true));
 
 
 /* Feedback is submitted to a same-origin Vercel endpoint; email credentials stay on the server. */
@@ -4403,6 +4514,7 @@ document.getElementById("refreshBtn").addEventListener("click",()=>refreshAll(tr
 })();
 
 /* bootstrap */
+renderRespiratoryTables();
 loadCaches();
 syncPeriodOptions();
 applyTimeWindow();
@@ -4444,7 +4556,7 @@ window.HS_ZH_CN = Object.assign(window.HS_ZH_CN || Object.create(null), {
  "Sources & freshness": "数据来源与更新状态",
  "Official-source interface using NYC Health and NYC Open Data. Every section retains its source notes and reporting dates.": "本网站采用纽约市卫生局及 NYC Open Data 等官方数据源。各个板块均保留数据来源说明和报告日期。",
  "Healthscope NYC Overview": "Healthscope NYC 总览",
- "NYC public health indicators with transparent source dates": "纽约市公共卫生指标，并清晰标注数据来源日期",
+ "New York City public health indicators": "纽约市公共卫生指标，并清晰标注数据来源日期",
  "Verified public sources": "经核实的公共数据来源",
  "At a glance": "一览",
  "Use the sidebar to move between surveillance, prevention, care, environment and source quality.": "使用侧边栏浏览疾病监测、预防、医疗服务、环境和数据质量。",
@@ -4852,7 +4964,7 @@ const es={
 "Data quality":"Calidad de datos","Sources & freshness":"Fuentes y actualización",
 "Official-source interface using NYC Health and NYC Open Data. Every section retains its source notes and reporting dates.":"Interfaz basada en fuentes oficiales de NYC Health y NYC Open Data. Cada sección conserva sus fuentes y fechas de publicación.",
 "Healthscope NYC Overview":"Resumen de Healthscope NYC",
-"NYC public health indicators with transparent source dates":"Indicadores de salud pública de NYC con fechas de origen transparentes",
+"New York City public health indicators":"Indicadores de salud pública de NYC con fechas de origen transparentes",
 "Verified public sources":"Fuentes públicas verificadas",
 "At a glance":"De un vistazo",
 "Use the sidebar to move between surveillance, prevention, care, environment and source quality.":"Usa el menú lateral para explorar vigilancia, prevención, atención, entorno y calidad de fuentes.",
@@ -5187,6 +5299,9 @@ function translateChineseDynamic(s){
   for(const [re,sub] of patterns)v=v.replace(re,sub);
   return tr(convertDates(v));
 }
+Object.assign(es,{"New York City public health indicators":"Indicadores de salud pública de Nueva York","Section":"Sección","Skip to content":"Saltar al contenido","Week over week":"Semana a semana","Data notes":"Notas de datos","View weekly data":"Ver datos semanales","Week ending":"Semana terminada","Respiratory ED visits (%)":"Visitas respiratorias a urgencias (%)","Saved snapshot in use":"Datos guardados en uso"});
+Object.assign(window.HS_ZH_CN||{},{"New York City public health indicators":"纽约市公共卫生指标","Section":"栏目","Skip to content":"跳转到内容","Week over week":"与前一周相比","Data notes":"数据说明","View weekly data":"查看每周数据","Week ending":"截至该周","Respiratory ED visits (%)":"呼吸道疾病急诊就诊比例（%）","Saved snapshot in use":"正在使用已保存数据"});
+Object.assign(window.HS_ZH_HK||{},{"New York City public health indicators":"紐約市公共衞生指標","Section":"欄目","Skip to content":"跳到內容","Week over week":"與前一週相比","Data notes":"資料說明","View weekly data":"查看每週數據","Week ending":"截至該週","Respiratory ED visits (%)":"呼吸道疾病急症就診比例（%）","Saved snapshot in use":"使用已儲存資料"});
 function dynamicTranslate(s){
   if(lang==="en") return s;
   if(lang==="zh-CN"||lang==="yue-Hant-HK")return translateChineseDynamic(s);
@@ -5265,111 +5380,30 @@ if(switcher)switcher.addEventListener("change",e=>window.hsChangeLanguage(e.targ
 const dialog=document.getElementById("hsIntro");
 const loading=document.getElementById("hsLoading");
 const choose=document.getElementById("hsLanguageScreen");
-let preferred="en";
-try{preferred=localStorage.getItem("hs-language")||"en"}catch(e){}
+let preferred="en", savedLanguage=false;
+try{const saved=localStorage.getItem("hs-language");if(["en","es","zh-CN","yue-Hant-HK"].includes(saved)){preferred=saved;savedLanguage=true}}catch(e){}
 if(!["en","es","zh-CN","yue-Hant-HK"].includes(preferred))preferred="en";
 lang=preferred;
 translatePage();
-
-// Lightweight pointer-reactive constellation. The page itself does not depend on canvas support.
-(function initIntroAtmosphere(){
-  const intro=dialog,canvas=intro&&intro.querySelector("#hsIntroCanvas");
-  if(!intro||!canvas||!canvas.getContext)return;
-  const reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const ctx=canvas.getContext("2d",{alpha:true});
-  if(!ctx)return;
-  const coarse=window.matchMedia&&window.matchMedia("(pointer:coarse)").matches;
-  let width=0,height=0,dpr=1,particles=[],raf=0,last=0,alive=true;
-  const pointer={x:-9999,y:-9999,active:false};
-  function resize(){
-    const rect=intro.getBoundingClientRect();
-    width=Math.max(1,rect.width);height=Math.max(1,rect.height);
-    dpr=Math.min(window.devicePixelRatio||1,1.6);
-    canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-    const count=reduced?0:(coarse?22:Math.min(54,Math.max(28,Math.round(width*height/18000))));
-    particles=Array.from({length:count},()=>({
-      x:Math.random()*width,y:Math.random()*height,
-      vx:(Math.random()-.5)*.32,vy:(Math.random()-.5)*.32,
-      radius:Math.random()*1.35+.55
-    }));
-  }
-  function onPointer(e){
-    const rect=intro.getBoundingClientRect();
-    pointer.x=e.clientX-rect.left;pointer.y=e.clientY-rect.top;pointer.active=true;
-    intro.style.setProperty("--hs-x",pointer.x+"px");
-    intro.style.setProperty("--hs-y",pointer.y+"px");
-  }
-  function onLeave(){pointer.active=false}
-  function draw(now){
-    if(!alive||!intro.isConnected||intro.hidden)return;
-    raf=requestAnimationFrame(draw);
-    if(now-last<33||document.hidden)return;
-    last=now;
-    ctx.clearRect(0,0,width,height);
-    if(pointer.active){
-      const halo=ctx.createRadialGradient(pointer.x,pointer.y,4,pointer.x,pointer.y,170);
-      halo.addColorStop(0,"rgba(100,228,199,.085)");
-      halo.addColorStop(1,"rgba(100,228,199,0)");
-      ctx.fillStyle=halo;ctx.fillRect(pointer.x-170,pointer.y-170,340,340);
-    }
-    for(let i=0;i<particles.length;i++){
-      const a=particles[i];
-      const dx=a.x-pointer.x,dy=a.y-pointer.y;
-      const dist=Math.hypot(dx,dy);
-      if(pointer.active&&dist<115&&dist>0){
-        const push=(115-dist)/115*.25;
-        a.x+=dx/dist*push;a.y+=dy/dist*push;
-      }
-      a.x+=a.vx;a.y+=a.vy;
-      if(a.x<0||a.x>width)a.vx*=-1;
-      if(a.y<0||a.y>height)a.vy*=-1;
-      ctx.beginPath();ctx.arc(a.x,a.y,a.radius,0,Math.PI*2);
-      ctx.fillStyle="rgba(136,232,214,.55)";ctx.fill();
-      for(let j=i+1;j<particles.length;j++){
-        const b=particles[j],ddx=a.x-b.x,ddy=a.y-b.y,d2=ddx*ddx+ddy*ddy;
-        if(d2<130*130){
-          ctx.strokeStyle="rgba(106,197,190,"+((1-d2/(130*130))*.15).toFixed(3)+")";
-          ctx.lineWidth=.7;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
-        }
-      }
-    }
-  }
-  resize();
-  intro.addEventListener("pointermove",onPointer,{passive:true});
-  intro.addEventListener("pointerdown",onPointer,{passive:true});
-  intro.addEventListener("pointerleave",onLeave,{passive:true});
-  window.addEventListener("resize",resize,{passive:true});
-  if(!reduced)raf=requestAnimationFrame(draw);
-  window.hsStopIntroEffects=function(){
-    alive=false;cancelAnimationFrame(raf);
-    window.removeEventListener("resize",resize);
-    intro.removeEventListener("pointermove",onPointer);
-    intro.removeEventListener("pointerdown",onPointer);
-    intro.removeEventListener("pointerleave",onLeave);
-  };
-})();
 
 function dismiss(next){
   if(typeof window.hsStopIntroEffects==="function")window.hsStopIntroEffects();
   window.hsChangeLanguage(next);
   document.documentElement.classList.remove("hs-gated");
-  dialog.classList.add("hs-leaving");
-  setTimeout(()=>{dialog.hidden=true;dialog.remove();},350);
+  dialog.hidden=true;dialog.remove();
+  document.getElementById("mainContent").focus({preventScroll:true});
 }
 choose.querySelectorAll("[data-hs-language]").forEach(button=>{
   button.addEventListener("click",()=>dismiss(button.dataset.hsLanguage));
 });
-setTimeout(()=>{
-  if(!dialog.isConnected)return;
-  loading.hidden=true;
-  choose.hidden=false;
-  const preferredButton=choose.querySelector('[data-hs-language="'+preferred+'"]');
-  if(preferredButton)preferredButton.focus();
-},window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches?180:2350);
+if(savedLanguage){dismiss(preferred)}
+else {
+  loading.hidden=true;choose.hidden=false;
+  choose.querySelector('[data-hs-language="'+preferred+'"]')?.focus();
+}
 })();
 </script>
-<script defer src="/assets/healthscope-experience.js?v=1"></script>
+<script defer src="/assets/healthscope-experience.js?v=2"></script>
 <script defer src="/assets/healthscope-pollution.js?v=3"></script>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body></html>

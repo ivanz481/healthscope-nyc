@@ -9,7 +9,7 @@
  const langScreen=document.getElementById("hsLanguageScreen");
  const loading=document.getElementById("hsLoading");
  const root=document.documentElement;
- if(!intro||!langScreen||!loading)return;
+ // Returning visitors go directly to the dashboard; the health note still updates.
  const tips=[
   {
    source:"CDC", url:"https://www.cdc.gov/physical-activity-basics/adding-adults/",
@@ -99,7 +99,7 @@
    el.setAttribute("aria-label",ui[l].link.replace("↗","").trim()+" — "+tip.source);
   });
  }
- const choices=langScreen.querySelectorAll("[data-hs-language]");
+ const choices=langScreen?langScreen.querySelectorAll("[data-hs-language]"):[];
  function highlightChoice(lang){
   choices.forEach(el=>el.classList.toggle("hx-preferred",el.dataset.hsLanguage===lang));
  }
@@ -167,7 +167,7 @@
     return result;
   };
  }
- assembleLogo();
+ // The language chooser is shown immediately; no animated loading screen.
  // Keep an already-open dashboard's note accurate after a calendar-day change.
  const refresh=setInterval(()=>renderTips(currentLanguage()),60000);
  window.addEventListener("pagehide",()=>clearInterval(refresh),{once:true});
