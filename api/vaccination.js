@@ -20,7 +20,8 @@ export default async function handler(req, res) {
       headers: {
         "User-Agent": "Healthscope-NYC/1.0",
         Accept: "text/html"
-      }
+      },
+      signal: AbortSignal.timeout(8000)
     });
 
     if (!response.ok) {
@@ -30,14 +31,14 @@ export default async function handler(req, res) {
     const text = stripHtml(await response.text());
 
     const flu = text.match(
-      /As of\s+([A-Za-z]+\s+\d{1,2},\s+\d{4}),\s+(\d+(?:\.\d+)?)%\s+of NYC children and adolescents ages 6 months to 17 years had received an annual flu vaccine during the\s+([0-9]{4}-[0-9]{2})\s+influenza season/i
+      /As of\s+([A-Za-z]+\s+\d{1,2},\s+\d{4}),\s+(\d+(?:\.\d+)?)%\s+of NYC children and adolescents ages 6 months (?:to|through) 17 years had received an annual flu vaccine during the\s+([0-9]{4}[-–][0-9]{2,4})\s+influenza season/i
     );
 
     const updated = text.match(
       /Last updated on\s+([A-Za-z]+\s+\d{1,2},\s+\d{4})\s+with data through\s+([A-Za-z]+\s+\d{1,2},\s+\d{4})/i
     );
 
-    if (!flu) {
+    if (!flu || !Number.isFinite(Date.parse(flu[1])) || Number(flu[2]) < 0 || Number(flu[2]) > 100) {
       throw new Error("Could not parse NYC childhood influenza coverage");
     }
 
@@ -51,7 +52,7 @@ export default async function handler(req, res) {
 
     res.setHeader(
       "Cache-Control",
-      "s-maxage=21600, stale-while-revalidate=86400"
+      "s-maxage=3600, stale-while-revalidate=3600"
     );
 
     res.status(200).json({
@@ -62,7 +63,8 @@ export default async function handler(req, res) {
       ...payload
     });
   } catch (error) {
-    res.status(500).json({
+    res.setHeader("Cache-Control", "no-store");
+    res.status(502).json({
       success: false,
       error: "Unable to retrieve NYC childhood vaccination data",
       details: error.message

@@ -19,7 +19,8 @@ export default async function handler(req, res) {
       params.toString();
 
     const response = await fetch(url, {
-      headers: { Accept: "application/json" }
+      headers: { Accept: "application/json" },
+      signal: AbortSignal.timeout(8000)
     });
 
     if (!response.ok) {
@@ -27,10 +28,11 @@ export default async function handler(req, res) {
     }
 
     const data = await response.json();
+    if (!Array.isArray(data) || !data.length) throw new Error("Empty 911 result");
 
     res.setHeader(
       "Cache-Control",
-      "s-maxage=3600, stale-while-revalidate=86400"
+      "s-maxage=1800, stale-while-revalidate=1800"
     );
 
     res.status(200).json({
@@ -39,7 +41,8 @@ export default async function handler(req, res) {
       data
     });
   } catch (error) {
-    res.status(500).json({
+    res.setHeader("Cache-Control", "no-store");
+    res.status(502).json({
       success: false,
       error: "Unable to retrieve NYC Open Data",
       details: error.message

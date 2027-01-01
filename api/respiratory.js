@@ -32,7 +32,8 @@ function parseCSV(text) {
     rows.push(row);
   }
 
-  const headers = rows[0].map(h => h.trim());
+  if (!rows.length) throw new Error("Empty respiratory CSV");
+  const headers = rows[0].map(h => h.trim().replace(/^\uFEFF/, ""));
 
   return rows.slice(1).map(values => {
     const obj = {};
@@ -55,7 +56,8 @@ export default async function handler(req, res) {
       "https://raw.githubusercontent.com/nychealth/respiratory-illness-data/main/data/OpenData_NYC_Respiratory_Illness_Data.csv";
 
     const response = await fetch(url, {
-      headers: { "User-Agent": "Healthscope-NYC" }
+      headers: { "User-Agent": "Healthscope-NYC" },
+      signal: AbortSignal.timeout(8000)
     });
 
     if (!response.ok) {
@@ -74,13 +76,13 @@ export default async function handler(req, res) {
     const byDate = new Map();
 
     for (const row of rows) {
-      if (row.Submetric !== "Overall") continue;
+      if (row.Submetric !== "Overall" || row.Display !== "Percent" || row.Value === "") continue;
       const key = metricMap[row.Metric];
       if (!key) continue;
 
       const date = isoDate(row.Date);
       const value = Number(row.Value);
-      if (!date || !Number.isFinite(value)) continue;
+      if (!date || !Number.isFinite(Date.parse(date)) || !Number.isFinite(value) || value < 0 || value > 100) continue;
 
       if (!byDate.has(date)) {
         byDate.set(date, {
@@ -112,12 +114,13 @@ export default async function handler(req, res) {
     const latest = history[history.length - 1];
     const previous = history.length > 1 ? history[history.length - 2] : null;
 
-    const panelRows = rows
-      .filter(row =>
-        row.Metric === "Respiratory panel results" &&
-        isoDate(row.Date) === latest.date &&
-        Number.isFinite(Number(row.Value))
-      )
+    // Lab reporting follows its own cadence; never label it with the ED week.
+    const validPanel = rows.filter(row => row.Metric === "Respiratory panel results" &&
+      row.Display === "Percent" && isoDate(row.Date) && row.Value !== "" &&
+      Number.isFinite(Number(row.Value)) && Number(row.Value) >= 0 && Number(row.Value) <= 100);
+    const panelDate = validPanel.map(row => isoDate(row.Date)).sort().at(-1) || null;
+    const panelRows = validPanel
+      .filter(row => isoDate(row.Date) === panelDate)
       .map(row => ({
         virus: row.Submetric,
         value: Number(row.Value),
@@ -126,7 +129,7 @@ export default async function handler(req, res) {
 
     res.setHeader(
       "Cache-Control",
-      "s-maxage=3600, stale-while-revalidate=86400"
+      "s-maxage=1800, stale-while-revalidate=1800"
     );
 
     res.status(200).json({
@@ -134,11 +137,13 @@ export default async function handler(req, res) {
       fetchedAt: new Date().toISOString(),
       latest,
       previous,
+      panelDate,
       panel: panelRows,
       history
     });
   } catch (error) {
-    res.status(500).json({
+    res.setHeader("Cache-Control", "no-store");
+    res.status(502).json({
       success: false,
       error: "Unable to retrieve NYC respiratory illness data",
       details: error.message
